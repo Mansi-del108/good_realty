@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageIntro } from "@/components/page-intro";
+export const metadata: Metadata = { title: "The Good Journal", description: "Thoughtful notes on homes, neighbourhoods and living well across Delhi NCR.", alternates: { canonical: "/journal" } };
+export default function Journal() { return <main><PageIntro eyebrow="NOTES ON LIVING WELL" title="The Good Journal." description="A local perspective on homes, neighbourhoods and the small things that make a place feel like yours." /><section className="journal-list"><article className="journal-feature"><div className="journal-image"></div><div className="journal-copy"><p className="eyebrow">THE NEIGHBOURHOOD EDIT · 6 MIN READ</p><h3>Finding a slower rhythm on Golf Course Road</h3><p>A local guide to the green edges, thoughtful architecture and small rituals that make this corner of Gurugram feel like home.</p><Link className="text-link" href="/journal/golf-course-road">Read the story <span>↗</span></Link></div></article></section></main>; }

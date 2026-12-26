@@ -1,0 +1,4 @@
+"use client";
+import { useEffect, useState } from "react";
+
+export function CookieConsent() { const [visible, setVisible] = useState(false); useEffect(() => { setVisible(!localStorage.getItem("good-cookie-choice")); }, []); function choose(value: string) { localStorage.setItem("good-cookie-choice", JSON.stringify({ value, version: "2026-12-19", timestamp: new Date().toISOString() })); setVisible(false); } if (!visible) return null; return <aside className="cookie-banner" aria-label="Cookie choices"><div><strong>Your privacy matters.</strong><p>We use essential cookies to make this site work. Analytics and marketing cookies stay off unless you choose to allow them.</p></div><div className="cookie-actions"><button onClick={() => choose("necessary")}>Necessary only</button><button onClick={() => choose("all")}>Allow all</button></div></aside>; }

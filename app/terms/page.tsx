@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { PageIntro } from "@/components/page-intro";
+export const metadata: Metadata = { title: "Terms", description: "Terms for using Good Realty.", alternates: { canonical: "/terms" } };
+export default function Terms() { return <main><PageIntro eyebrow="LEGAL" title="Clear terms matter." description="The terms that guide our services and your use of Good Realty." /><section className="legal-page"><p className="eyebrow">DRAFT FOR COUNSEL REVIEW</p><h2>Website terms</h2><p>This page is a launch placeholder. Replace it with final counsel-approved terms before launch. The final text should explain the website service, account requirements, listing accuracy, intellectual property, liability, governing law and contact details.</p><p>For questions, contact <a href="mailto:hello@goodrealty.in">hello@goodrealty.in</a>.</p></section></main>; }

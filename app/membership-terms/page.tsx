@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { PageIntro } from "@/components/page-intro";
+export const metadata: Metadata = { title: "Membership terms", description: "Terms for Good Realty Private Circle membership.", alternates: { canonical: "/membership-terms" } };
+export default function MembershipTerms() { return <main><PageIntro eyebrow="LEGAL" title="Private Circle, clearly understood." description="The terms for Good Realty Private Circle membership." /><section className="legal-page"><p className="eyebrow">DRAFT FOR COUNSEL REVIEW</p><h2>Membership terms</h2><p>This page is a launch placeholder. Replace it with counsel-approved membership terms covering eligibility, tiers, fees, payment links, renewal, cancellation, member-only property access and the limits of the service.</p></section></main>; }

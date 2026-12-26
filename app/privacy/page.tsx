@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { PageIntro } from "@/components/page-intro";
+export const metadata: Metadata = { title: "Privacy", description: "Good Realty privacy information.", alternates: { canonical: "/privacy" } };
+export default function Privacy() { return <main><PageIntro eyebrow="LEGAL" title="Privacy, with care." description="We respect the trust you place in us when you share information." /><section className="legal-page"><p className="eyebrow">DRAFT FOR COUNSEL REVIEW</p><h2>Privacy notice</h2><p>This page is a launch placeholder. Before publication, replace it with counsel-approved privacy terms describing the information Good Realty collects, how it is used and shared, retention, security, user rights, cookies, messaging consent and the privacy contact.</p><p>For privacy questions, contact <a href="mailto:privacy@goodrealty.in">privacy@goodrealty.in</a>.</p></section></main>; }

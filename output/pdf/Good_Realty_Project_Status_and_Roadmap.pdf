@@ -1,0 +1,339 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1142 >>
+stream
+q
+0.957 0.946 0.915 rg 0 0 595.28 841.89 re f
+0.32 0.36 0.31 rg 0 0 18 841.89 re f
+BT /F2 12 Tf 0.42 0.45 0.38 rg 48 700 Td (GOOD REALTY) Tj ET
+BT /F3 38 Tf 0.12 0.15 0.13 rg 48 634 Td (Project Status) Tj ET
+BT /F3 38 Tf 0.12 0.15 0.13 rg 48 590 Td (and Future Roadmap) Tj ET
+BT /F1 11 Tf 0.38 0.40 0.36 rg 48 548 Td (Launch PRD  |  19 December 2026) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 505 m 547 505 l S
+BT /F2 9 Tf 0.42 0.45 0.38 rg 48 475 Td (CURRENT ESTIMATED COMPLETION) Tj ET
+BT /F3 32 Tf 0.32 0.36 0.31 rg 48 425 Td (55-60%) Tj ET
+0.84 0.83 0.77 rg 48 389.89 499 10 re f
+0.40 0.44 0.37 rg 48 389.89 299 10 re f
+BT /F1 10 Tf 0.18 0.20 0.18 rg 48 393 Td (Frontend experience and public launch scaffold) Tj ET
+BT /F1 9.5 Tf 0.43 0.44 0.40 rg 48 375 Td (Backend platform, integrations and production operations remain outstanding) Tj ET
+BT /F1 8.5 Tf 0.45 0.46 0.43 rg 48 120 Td (Prepared from the launch PRD and implementation inspected in the workspace.) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 38 m 547.28 38 l S
+BT /F2 8 Tf 0.45 0.47 0.42 rg 48 24 Td (GOOD REALTY  |  PROJECT STATUS) Tj ET
+BT /F2 8 Tf 0.45 0.47 0.42 rg 535.28 24 Td (01) Tj ET
+Q
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3097 >>
+stream
+q
+BT /F2 8 Tf 0.42 0.45 0.38 rg 48 803.89 Td (01 / EXECUTIVE SUMMARY) Tj ET
+BT /F3 21 Tf 0.15 0.18 0.16 rg 48 780.89 Td (Where the project stands) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 765.89 m 547.28 765.89 l S
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 740.89 Td (Good Realty has progressed from an empty workspace to a stable, public-facing Next.js) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 727.4 Td (application. The existing implementation demonstrates the visual direction, route structure,) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 713.91 Td (responsive layout, search experience, content pages and an interactive launch preview.) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 688.42 Td (Status at a glance) Tj ET
+0.96 0.95 0.91 rg 48 649.42 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 678.42 Td (Marketing pages and route structure) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 678.42 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 618.42 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 647.42 Td (Search, filters and saved-search preview) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 647.42 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 587.42 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 616.42 Td (Listing pages and viewing/enquiry previews) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 616.42 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 556.42 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 585.42 Td (OTP sign-in UI and demo verification) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 585.42 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 525.42 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 554.42 Td (SEO foundation, sitemap and structured metadata) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 554.42 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 494.41999999999996 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 523.42 Td (Production build and route validation) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 523.42 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 463.41999999999996 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 492.41999999999996 Td (Database, API, authentication and integrations) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 492.41999999999996 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 432.41999999999996 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 461.41999999999996 Td (Admin console and lister/member portals) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 461.41999999999996 Td (OUTSTANDING) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 419.41999999999996 Td (Current assessment) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 402.41999999999996 Td (The project is suitable for design review and stakeholder demonstrations. It is not yet a) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 388.92999999999995 Td (production real-estate platform: contact data is not persisted to a server, listings are) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 375.43999999999994 Td (preview data, and SMS, WhatsApp, email, payments and administrator workflows are not live.) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 38 m 547.28 38 l S
+BT /F2 8 Tf 0.45 0.47 0.42 rg 48 24 Td (GOOD REALTY  |  PROJECT STATUS) Tj ET
+BT /F2 8 Tf 0.45 0.47 0.42 rg 535.28 24 Td (02) Tj ET
+Q
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2595 >>
+stream
+q
+BT /F2 8 Tf 0.42 0.45 0.38 rg 48 803.89 Td (02 / COMPLETED WORK) Tj ET
+BT /F3 21 Tf 0.15 0.18 0.16 rg 48 780.89 Td (Implementation delivered) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 765.89 m 547.28 765.89 l S
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 736.89 Td (Platform foundation) Tj ET
+0.38 0.42 0.35 rg 48 718.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 719.89 Td (Next.js 15 App Router project with TypeScript and responsive styles.) Tj ET
+0.38 0.42 0.35 rg 48 700.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 701.89 Td (33 statically or dynamically generated routes validated by a successful production) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 688.89 Td (build.) Tj ET
+0.38 0.42 0.35 rg 48 669.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 670.89 Td (Central design tokens and a consistent warm-neutral editorial visual system.) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 648.89 Td (Public marketing experience) Tj ET
+0.38 0.42 0.35 rg 48 630.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 631.89 Td (Homepage, residences search, city and listing detail pages.) Tj ET
+0.38 0.42 0.35 rg 48 612.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 613.89 Td (Villas, penthouses, apartments, builder floors and plots.) Tj ET
+0.38 0.42 0.35 rg 48 594.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 595.89 Td (Locations, new launches, Private Circle, journal and contact pages.) Tj ET
+0.38 0.42 0.35 rg 48 576.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 577.89 Td (About, privacy, terms, listing terms, membership terms and cookies.) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 555.89 Td (Progress added in this build) Tj ET
+0.38 0.42 0.35 rg 48 537.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 538.89 Td (Interactive OTP sign-in/sign-up preview with expiry, resend and attempt limits.) Tj ET
+0.38 0.42 0.35 rg 48 519.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 520.89 Td (Browser-saved searches and browser-saved listing actions.) Tj ET
+0.38 0.42 0.35 rg 48 501.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 502.89 Td (Enquiry, viewing and property-introduction forms with consent and validation.) Tj ET
+0.38 0.42 0.35 rg 48 483.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 484.89 Td (Prefilled WhatsApp listing-share text and cookie consent records.) Tj ET
+0.38 0.42 0.35 rg 48 465.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 466.89 Td (Expanded budget, property type, bedroom and locality filter presentation.) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 38 m 547.28 38 l S
+BT /F2 8 Tf 0.45 0.47 0.42 rg 48 24 Td (GOOD REALTY  |  PROJECT STATUS) Tj ET
+BT /F2 8 Tf 0.45 0.47 0.42 rg 535.28 24 Td (03) Tj ET
+Q
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 2529 >>
+stream
+q
+BT /F2 8 Tf 0.42 0.45 0.38 rg 48 803.89 Td (03 / TECHNICAL QUALITY) Tj ET
+BT /F3 21 Tf 0.15 0.18 0.16 rg 48 780.89 Td (Verification and known limitations) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 765.89 m 547.28 765.89 l S
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 736.89 Td (Verified) Tj ET
+0.96 0.95 0.91 rg 48 697.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 726.89 Td (Production build: npm run build) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 726.89 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 666.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 695.89 Td (TypeScript and compilation checks) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 695.89 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 635.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 664.89 Td (Static page generation) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 664.89 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 604.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 633.89 Td (Login route HTTP 200) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 633.89 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 573.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 602.89 Td (Residences route HTTP 200) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 602.89 Td (COMPLETE) Tj ET
+0.96 0.95 0.91 rg 48 542.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 571.89 Td (Listing route HTTP 200) Tj ET
+BT /F2 8.2 Tf 0.25 0.46 0.29 rg 465 571.89 Td (COMPLETE) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 529.89 Td (Known limitations) Tj ET
+0.38 0.42 0.35 rg 48 511.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 512.89 Td (Listings are sample data and are not verification-backed.) Tj ET
+0.38 0.42 0.35 rg 48 493.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 494.89 Td (OTP 123456 is a demonstration code; no SMS is sent.) Tj ET
+0.38 0.42 0.35 rg 48 475.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 476.89 Td (Form submissions remain in browser storage and are not delivered.) Tj ET
+0.38 0.42 0.35 rg 48 457.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 458.89 Td (No server-side authentication, sessions or role authorisation.) Tj ET
+0.38 0.42 0.35 rg 48 439.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 440.89 Td (No Supabase schema, RLS policies, R2 media or REST API.) Tj ET
+0.38 0.42 0.35 rg 48 421.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 422.89 Td (No real payment, analytics, CMS, monitoring or security infrastructure.) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 38 m 547.28 38 l S
+BT /F2 8 Tf 0.45 0.47 0.42 rg 48 24 Td (GOOD REALTY  |  PROJECT STATUS) Tj ET
+BT /F2 8 Tf 0.45 0.47 0.42 rg 535.28 24 Td (04) Tj ET
+Q
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 2502 >>
+stream
+q
+BT /F2 8 Tf 0.42 0.45 0.38 rg 48 803.89 Td (04 / FUTURE ROADMAP) Tj ET
+BT /F3 21 Tf 0.15 0.18 0.16 rg 48 780.89 Td (Priorities through launch) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 765.89 m 547.28 765.89 l S
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 736.89 Td (Phase 1 - Platform foundation) Tj ET
+0.38 0.42 0.35 rg 48 718.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 719.89 Td (Create a monorepo structure or clearly separated marketing, app and admin projects.) Tj ET
+0.38 0.42 0.35 rg 48 700.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 701.89 Td (Configure Supabase schemas, migrations and RLS for users and listings.) Tj ET
+0.38 0.42 0.35 rg 48 682.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 683.89 Td (Implement secure REST API with Zod validation and consistent errors.) Tj ET
+0.38 0.42 0.35 rg 48 664.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 665.89 Td (Add httpOnly shared-domain sessions and server-side role checks.) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 643.89 Td (Phase 2 - Core transaction flows) Tj ET
+0.38 0.42 0.35 rg 48 625.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 626.89 Td (Deliver real mobile OTP and email/password authentication.) Tj ET
+0.38 0.42 0.35 rg 48 607.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 608.89 Td (Build saved homes, saved searches and viewing/enquiry workflows.) Tj ET
+0.38 0.42 0.35 rg 48 589.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 590.89 Td (Add lister workspace, document verification and listing approval.) Tj ET
+0.38 0.42 0.35 rg 48 571.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 572.89 Td (Implement WhatsApp, email and SMS notification providers.) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 550.89 Td (Phase 3 - Commercial and operations) Tj ET
+0.38 0.42 0.35 rg 48 532.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 533.89 Td (Add member applications, tiers, payment links and member areas.) Tj ET
+0.38 0.42 0.35 rg 48 514.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 515.89 Td (Build the admin console, audit log and response-management queues.) Tj ET
+0.38 0.42 0.35 rg 48 496.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 497.89 Td (Add Cloudflare R2 media uploads and image optimisation.) Tj ET
+0.38 0.42 0.35 rg 48 478.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 479.89 Td (Configure Razorpay webhooks and membership payment status.) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 38 m 547.28 38 l S
+BT /F2 8 Tf 0.45 0.47 0.42 rg 48 24 Td (GOOD REALTY  |  PROJECT STATUS) Tj ET
+BT /F2 8 Tf 0.45 0.47 0.42 rg 535.28 24 Td (05) Tj ET
+Q
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 2865 >>
+stream
+q
+BT /F2 8 Tf 0.42 0.45 0.38 rg 48 803.89 Td (05 / LAUNCH READINESS) Tj ET
+BT /F3 21 Tf 0.15 0.18 0.16 rg 48 780.89 Td (Go-live checklist) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 765.89 m 547.28 765.89 l S
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 736.89 Td (Must be complete before launch) Tj ET
+0.96 0.95 0.91 rg 48 697.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 726.89 Td (40+ approved listings across Noida, Gurugram and Delhi) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 726.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 666.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 695.89 Td (¹5 Cr price floor enforced by UI, API and database) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 695.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 635.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 664.89 Td (Real enquiry, viewing and membership flows) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 664.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 604.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 633.89 Td (Admin approval, lister verification and 2-factor) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 633.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 573.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 602.89 Td (Always-on API, monitoring and restore-tested backups) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 602.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 542.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 571.89 Td (Domains, DNS, SSL and security headers) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 571.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 511.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 540.89 Td (Counsel-approved legal pages and consent) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 540.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 480.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 509.89 Td (SEO validation, redirects and sitemap submission) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 509.89 Td (OUTSTANDING) Tj ET
+0.96 0.95 0.91 rg 48 449.89 499 24 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 58 478.89 Td (Accessibility, performance and security review) Tj ET
+BT /F2 8.2 Tf 0.56 0.38 0.20 rg 465 478.89 Td (OUTSTANDING) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 436.89 Td (Immediate next three actions) Tj ET
+0.38 0.42 0.35 rg 48 418.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 419.89 Td (Approve the current PRD and finalise brand assets, domains and providers.) Tj ET
+0.38 0.42 0.35 rg 48 400.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 401.89 Td (Build the database/API foundation and price-floor enforcement.) Tj ET
+0.38 0.42 0.35 rg 48 382.89 4 4 re f
+BT /F1 9.2 Tf 0.18 0.20 0.18 rg 60 383.89 Td (Implement real OTP, listing workflows and admin approval.) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 38 m 547.28 38 l S
+BT /F2 8 Tf 0.45 0.47 0.42 rg 48 24 Td (GOOD REALTY  |  PROJECT STATUS) Tj ET
+BT /F2 8 Tf 0.45 0.47 0.42 rg 535.28 24 Td (06) Tj ET
+Q
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 2189 >>
+stream
+q
+BT /F2 8 Tf 0.42 0.45 0.38 rg 48 803.89 Td (06 / RISK AND RECOMMENDATION) Tj ET
+BT /F3 21 Tf 0.15 0.18 0.16 rg 48 780.89 Td (Executive decision) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 765.89 m 547.28 765.89 l S
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 736.89 Td (Primary risk) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 719.89 Td (The original PRD is a full three-front-end platform with a separate API and operational) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 706.4 Td (controls. A marketing frontend alone should not be presented as launch-ready. Compressing) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 692.91 Td (the scope without safeguarding authentication, private data and the price floor would create) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 679.42 Td (significant brand and legal risk.) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 653.93 Td (Recommendation) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 636.93 Td (Proceed with a staged build. Protect the ¹5 Cr rule and private-listing access first, then) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 623.4399999999999 Td (complete authentication and transaction flows, then deploy the public marketing experience) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 48 609.9499999999999 Td (and operations console. Soft-launch only after end-to-end testing and security sign-off.) Tj ET
+BT /F3 12 Tf 0.22 0.25 0.21 rg 48 584.4599999999999 Td (Estimated project state) Tj ET
+0.84 0.83 0.77 rg 48 388 499 22 re f
+0.40 0.44 0.37 rg 48 388 299 22 re f
+BT /F3 10 Tf 1 1 1 rg 60 439.89 Td (55-60% complete) Tj ET
+BT /F2 9.5 Tf 0.18 0.20 0.18 rg 48 386.89 Td (Frontend progress) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 198 386.89 Td (Approximately 60-70% complete) Tj ET
+BT /F2 9.5 Tf 0.18 0.20 0.18 rg 48 363.89 Td (Backend and integrations) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 198 363.89 Td (Approximately 5-15% complete) Tj ET
+BT /F2 9.5 Tf 0.18 0.20 0.18 rg 48 340.89 Td (Admin, operations and security) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.18 rg 198 340.89 Td (Approximately 5-10% complete) Tj ET
+0.82 0.81 0.76 RG 0.8 w 48 38 m 547.28 38 l S
+BT /F2 8 Tf 0.45 0.47 0.42 rg 48 24 Td (GOOD REALTY  |  PROJECT STATUS) Tj ET
+BT /F2 8 Tf 0.45 0.47 0.42 rg 535.28 24 Td (07) Tj ET
+Q
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000156 00000 n 
+0000000226 00000 n 
+0000000301 00000 n 
+0000000376 00000 n 
+0000000528 00000 n 
+0000001722 00000 n 
+0000001874 00000 n 
+0000005023 00000 n 
+0000005177 00000 n 
+0000007825 00000 n 
+0000007979 00000 n 
+0000010561 00000 n 
+0000010715 00000 n 
+0000013270 00000 n 
+0000013424 00000 n 
+0000016342 00000 n 
+0000016496 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+18738
+%%EOF

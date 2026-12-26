@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { PageIntro } from "@/components/page-intro";
+export const metadata: Metadata = { title: "Builder plots", description: "Selected residential plots across Delhi NCR.", alternates: { canonical: "/builder/plots" } };
+export default function BuilderPlots() { return <main><PageIntro eyebrow="THE GOOD COLLECTION · BY TYPE" title="A place to build your own idea of home." description="Residential plots in Delhi NCR, selected for their setting, potential and the possibilities they hold." /><section className="results-section"><div className="empty-state"><h2>We’re curating the right plots.</h2><p>Speak with our team about your plans and preferred locations.</p><a className="text-link" href="/contact">Start a conversation <span>↗</span></a></div></section></main>; }

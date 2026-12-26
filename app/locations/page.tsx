@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageIntro } from "@/components/page-intro";
+export const metadata: Metadata = { title: "Locations", description: "Explore residences and neighbourhoods in Gurugram, Delhi and Noida.", alternates: { canonical: "/locations" } };
+export default function Locations() { return <main><PageIntro eyebrow="ROOTED IN PLACE" title="The city is part of the home." description="Explore Delhi NCR through the neighbourhoods, green spaces and everyday rhythms that make each place its own." /><section className="results-section"><div className="location-grid"><Link href="/residences/gurugram" className="location-card location-gurgaon"><span>01</span><strong>Gurugram</strong><small>Explore residences ↗</small></Link><Link href="/residences/delhi" className="location-card location-delhi"><span>02</span><strong>Delhi</strong><small>Explore residences ↗</small></Link><Link href="/residences/noida" className="location-card location-noida"><span>03</span><strong>Noida</strong><small>Explore residences ↗</small></Link></div></section></main>; }

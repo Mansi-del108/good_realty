@@ -1,0 +1,11 @@
+import { getPublicProperties } from "@/lib/public-properties";
+export const dynamic = "force-dynamic";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { PropertyCard } from "@/components/property-card";
+import { PageIntro } from "@/components/page-intro";
+
+const cityNames: Record<string, string> = { gurugram: "Gurugram", delhi: "Delhi", noida: "Noida" };
+export function generateStaticParams() { return Object.keys(cityNames).map(city => ({ city })); }
+export async function generateMetadata({ params }: { params: Promise<{ city: string }> }): Promise<Metadata> { const { city } = await params; const name = cityNames[city]; return name ? { title: `Homes in ${name}`, description: `Explore selected residences in ${name}, Delhi NCR.`, alternates: { canonical: `/residences/${city}` } } : {}; }
+export default async function CityPage({ params }: { params: Promise<{ city: string }> }) { const { city } = await params; const name = cityNames[city]; if (!name) notFound(); const matches = (await getPublicProperties()).filter(p => p.city.toLowerCase() === city); return <main><PageIntro eyebrow="A SENSE OF PLACE" title={`Find your place in ${name}.`} description={`A local perspective on exceptional homes in ${name}. Explore residences selected with care, and find the neighbourhood that feels like yours.`} /><section className="results-section"><div className="results-count"><span>{matches.length} selected residences</span><a className="text-link" href="/residences">All NCR homes <span>↗</span></a></div>{matches.length ? <div className="property-grid">{matches.map(p => <PropertyCard key={p.slug} property={p} />)}</div> : <div className="empty-state"><h2>Good things take time.</h2><p>We’re curating homes in {name}. Speak with our team for a private search.</p><a className="text-link" href="/contact">Start a conversation <span>↗</span></a></div>}<div className="editorial-note"><p className="eyebrow">THE GOOD GUIDE</p><h2>A neighbourhood is a feeling.</h2><p>Our local team knows the pace, the quiet corners and the everyday details that make a place special. We’ll help you find the right fit, beyond the pin on a map.</p></div></section></main>; }
